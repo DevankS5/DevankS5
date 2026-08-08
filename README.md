@@ -6,7 +6,7 @@ Third-year B.Tech Computer Science (AI) at Galgotias University, India. Graduati
 
 **What I'm doing**
 
-- **Forward Deployed Engineer Intern @ Orygin AI** — I own a LangGraph + FastAPI agent that qualifies leads in Instagram and WhatsApp DMs for a paying client: prompting, guardrails, human-handoff thresholds, Docker deploy, CI/CD. Strangers type into it every day, which is most of what I've learned from it.
+- **Forward Deployed Engineer Intern @ Orygin AI** — Forward Deployed Engineer Intern @ Orygin AI — I built the outbound voice agent end to end: a LiveKit Agents worker running Gemini Live speech-to-speech, dialing real phone numbers over a SIP trunk, FastAPI + MongoDB behind it, and a campaign scheduler that runs up to 10 calls concurrently. Most of the work was latency and turn-taking — starting the model session while the phone is still ringing so there's no dead air on pickup, and retuning server-side VAD so the agent stops interrupting people. Telephony sits behind one interface, so swapping Twilio for an Indian provider (Vobiz, WhatsApp confirmations instead of SMS) was a one-line change. Strangers pick up the phone and talk to it, which is most of what I've learned from it..
 - **A2A agent mesh** — five agents on Google's Agent-to-Agent protocol v1.0: orchestrator control plane, a dedicated adversarial-critic agent, circuit breaker, health monitor. I built an oversight layer before I knew "AI control" was a field.
 - **AI security** — model backdoors, data poisoning, and control protocols for agents you can't fully trust.
 
